@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Finder</title>
+
+    <!-- Ícones Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo-buscador.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <!-- BUSCADOR -->
+    <header>
+
+        <form class="search-box" id="search-form">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Pesquise um game..."
+            >
+
+            <button type="submit" aria-label="Pesquisar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </form>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- FILTROS -->
+        <aside class="filters">
+
+            <h2>Filtros</h2>
+
+            <div class="filter-group">
+
+                <h3>Tipo de jogo</h3>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="tipo" value="mmorpg">
+                    MMORPG
+                </label>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="tipo" value="fps">
+                    FPS
+                </label>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="tipo" value="cooperativo">
+                    Cooperativo história
+                </label>
+
+            </div>
+
+            <div class="filter-group">
+
+                <h3>Plataforma</h3>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="plataforma" value="pc">
+                    PC
+                </label>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="plataforma" value="playstation">
+                    PlayStation
+                </label>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="plataforma" value="xbox">
+                    XBOX
+                </label>
+
+                <label class="filter-option">
+                    <input type="checkbox" name="plataforma" value="nintendo">
+                    Nintendo
+                </label>
+
+            </div>
+
+        </aside>
+
+
+        <!-- JOGOS -->
+        <section class="games-container">
+
+            <h2>Jogos encontrados</h2>
+
+            <div class="games-grid">
+
+                <div class="game-card game-1"
+                    data-name="Game 1"
+                    data-type="mmorpg"
+                    data-platform="pc">
+                    <span>Game 1</span>
+                </div>
+
+                <div class="game-card game-2"
+                    data-name="Game 2"
+                    data-type="fps"
+                    data-platform="playstation xbox">
+                    <span>Game 2</span>
+                </div>
+
+                <div class="game-card game-3"
+                    data-name="Game 3"
+                    data-type="cooperativo"
+                    data-platform="pc xbox">
+                    <span>Game 3</span>
+                </div>
+
+                <div class="game-card game-4"
+                    data-name="Game 4"
+                    data-type="mmorpg"
+                    data-platform="nintendo">
+                    <span>Game 4</span>
+                </div>
+
+                    <div class="game-card game-5"
+                    data-name="Game 4"
+                    data-type="mmorpg"
+                    data-platform="nintendo">
+                    <span>Game 5</span>
+                </div>
+
+                    <div class="game-card game-6"
+                    data-name="Game 4"
+                    data-type="mmorpg"
+                    data-platform="nintendo">
+                    <span>Game 6</span>
+                </div>
+
+                    <div class="game-card game-7"
+                    data-name="Game 4"
+                    data-type="mmorpg"
+                    data-platform="nintendo">
+                    <span>Game 7</span>
+                </div>
+
+                    <div class="game-card game-8"
+                    data-name="Game 4"
+                    data-type="mmorpg"
+                    data-platform="nintendo">
+                    <span>Game 8</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FUNCIONALIDADE DOS FILTROS -->
+    <script>
+
+        const searchInput = document.getElementById("search-input");
+        const cards = document.querySelectorAll(".game-card");
+        const filters = document.querySelectorAll(".filter-option input");
+
+        function filterGames() {
+
+            const search = searchInput.value.toLowerCase();
+
+            const selectedTypes = [
+                ...document.querySelectorAll('input[name="tipo"]:checked')
+            ].map(input => input.value);
+
+            const selectedPlatforms = [
+                ...document.querySelectorAll('input[name="plataforma"]:checked')
+            ].map(input => input.value);
+
+            cards.forEach(card => {
+
+                const name = card.dataset.name.toLowerCase();
+                const type = card.dataset.type;
+                const platforms = card.dataset.platform.split(" ");
+
+                const matchesSearch = name.includes(search);
+
+                const matchesType = selectedTypes.length === 0 ||
+                    selectedTypes.includes(type);
+
+                const matchesPlatform = selectedPlatforms.length === 0 ||
+                    selectedPlatforms.some(platform =>
+                        platforms.includes(platform)
+                    );
+
+                card.classList.toggle(
+                    "hidden",
+                    !(matchesSearch && matchesType && matchesPlatform)
+                );
+
+            });
+
+        }
+
+        searchInput.addEventListener("input", filterGames);
+
+        filters.forEach(filter => {
+            filter.addEventListener("change", filterGames);
+        });
+
+        document.getElementById("search-form").addEventListener("submit", event => {
+            event.preventDefault();
+            filterGames();
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play to Win - Meu Perfil</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo-usuario.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-gamepad"></i>
+            PLAY TO WIN
+        </div>
+
+        <!-- NOTIFICAÇÕES -->
+        <div class="notification-area">
+
+            <button class="notification-button" id="notification-button"
+                aria-label="Abrir notificações">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <span class="notification-count">3</span>
+
+            </button>
+
+            <div class="notification-menu" id="notification-menu">
+
+                <h3>Notificações</h3>
+
+                <div class="notification-item">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <span>
+                        <strong>Felipe_Gamer</strong> convidou você para jogar PUBG.
+                    </span>
+                </div>
+
+                <div class="notification-item">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>
+                        <strong>DarkWolf</strong> enviou uma solicitação de amizade.
+                    </span>
+                </div>
+
+                <div class="notification-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>
+                        <strong>LunaPlayer</strong> convidou você para uma sala de áudio.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- PERFIL DO USUÁRIO -->
+    <section class="profile-section">
+
+        <div class="profile-top">
+
+            <img
+                src="https://i.pravatar.cc/200?img=12"
+                alt="Foto de perfil do usuário"
+                class="profile-photo"
+            >
+
+            <div class="profile-data">
+
+                <h1>Mateus_Silva</h1>
+
+                <p>Jogador desde 2022 | Brasil</p>
+
+                <span class="premium-badge">
+                    <i class="fa-solid fa-crown"></i>
+                    CONTA PREMIUM
+                </span>
+
+                <div class="profile-details">
+
+                    <div class="profile-detail">
+                        Idioma:
+                        <strong>Português e Inglês</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        Reputação:
+                        <strong class="reputation">
+                            <i class="fa-solid fa-star"></i>
+                            Ótima
+                        </strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        Amigos:
+                        <strong>28</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- JOGOS DO USUÁRIO -->
+        <div class="games-section">
+
+            <h2>
+                <i class="fa-solid fa-trophy"></i>
+                Meus jogos
+            </h2>
+
+            <div class="games-list">
+
+                <div class="game-info">
+
+                    <h3>PUBG</h3>
+
+                    <p>Tempo de jogo: <strong>850 horas</strong></p>
+
+                    <p>Ranking: <strong>9/10</strong></p>
+
+                </div>
+
+
+                <div class="game-info">
+
+                    <h3>League of Legends</h3>
+
+                    <p>Tempo de jogo: <strong>620 horas</strong></p>
+
+                    <p>Ranking: <strong>8/10</strong></p>
+
+                </div>
+
+
+                <div class="game-info">
+
+                    <h3>Grand Theft Auto 6</h3>
+
+                    <p>Tempo de jogo: <strong>120 horas</strong></p>
+
+                    <p>Ranking: <strong>7/10</strong></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ÁREA INFERIOR -->
+    <main>
+
+
+        <!-- LISTA DE AMIGOS -->
+        <aside class="content-box">
+
+            <h2>
+                <i class="fa-solid fa-user-group"></i>
+                Meus amigos
+            </h2>
+
+            <div class="friends-list">
+
+
+                <div class="friend">
+
+                    <img src="https://i.pravatar.cc/100?img=11" alt="Avatar de Felipe">
+
+                    <div class="friend-data">
+                        <h3>Felipe_Gamer</h3>
+                        <p class="online">● Online</p>
+                    </div>
+
+                    <button class="invite-button" onclick="inviteFriend('Felipe_Gamer')"
+                        aria-label="Convidar Felipe">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="friend">
+
+                    <img src="https://api.dicebear.com/9.x/pixel-art/svg?seed=DragonPlayer" alt="Avatar de DragonPlayer">
+
+                    <div class="friend-data">
+                        <h3>DragonPlayer</h3>
+                        <p class="online">● Online</p>
+                    </div>
+
+                    <button class="invite-button" onclick="inviteFriend('DragonPlayer')"
+                        aria-label="Convidar DragonPlayer">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="friend">
+
+                    <img src="https://i.pravatar.cc/100?img=47" alt="Avatar de Ana">
+
+                    <div class="friend-data">
+                        <h3>Ana_LevelUp</h3>
+                        <p class="offline">● Offline</p>
+                    </div>
+
+                    <button class="invite-button" onclick="inviteFriend('Ana_LevelUp')"
+                        aria-label="Convidar Ana">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="friend">
+
+                    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=CyberNinja" alt="Avatar de CyberNinja">
+
+                    <div class="friend-data">
+                        <h3>CyberNinja</h3>
+                        <p class="online">● Online</p>
+                    </div>
+
+                    <button class="invite-button" onclick="inviteFriend('CyberNinja')"
+                        aria-label="Convidar CyberNinja">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="friend">
+
+                    <img src="https://i.pravatar.cc/100?img=68" alt="Avatar de Lucas">
+
+                    <div class="friend-data">
+                        <h3>Lucas_Pro</h3>
+                        <p class="online">● Online</p>
+                    </div>
+
+                    <button class="invite-button" onclick="inviteFriend('Lucas_Pro')"
+                        aria-label="Convidar Lucas">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="friend">
+
+                    <img src="https://api.dicebear.com/9.x/pixel-art/svg?seed=GhostHunter" alt="Avatar de GhostHunter">
+
+                    <div class="friend-data">
+                        <h3>GhostHunter</h3>
+                        <p class="offline">● Offline</p>
+                    </div>
+
+                    <button class="invite-button" onclick="inviteFriend('GhostHunter')"
+                        aria-label="Convidar GhostHunter">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- CHAT EM GRUPO -->
+        <section class="content-box chat-box">
+
+            <div class="chat-header">
+
+                <h2>
+                    <i class="fa-solid fa-comments"></i>
+                    Sala de conversa
+                </h2>
+
+                <span class="room-status">
+                    <i class="fa-solid fa-circle"></i>
+                    Sala ativa
+                </span>
+
+            </div>
+
+
+            <!-- PARTICIPANTES -->
+            <div class="participants" id="participants">
+
+                <div class="participant">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="">
+                    <span>Você</span>
+                </div>
+
+                <div class="participant">
+                    <img src="https://i.pravatar.cc/100?img=11" alt="">
+                    <span>Felipe</span>
+                </div>
+
+                <div class="participant">
+                    <img src="https://api.dicebear.com/9.x/pixel-art/svg?seed=DragonPlayer" alt="">
+                    <span>Dragon</span>
+                </div>
+
+                <div class="participant">
+                    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=CyberNinja" alt="">
+                    <span>Cyber</span>
+                </div>
+
+                <span class="participant-slots" id="participant-count">
+                    4/4 pessoas
+                </span>
+
+            </div>
+
+
+            <!-- MENSAGENS -->
+            <div class="chat-messages" id="chat-messages">
+
+
+                <div class="message">
+
+                    <img src="https://i.pravatar.cc/100?img=11" alt="">
+
+                    <div class="message-content">
+                        <strong>Felipe_Gamer</strong>
+                        <p>Fala, pessoal! Vamos jogar PUBG hoje?</p>
+                    </div>
+
+                </div>
+
+
+                <div class="message">
+
+                    <img src="https://api.dicebear.com/9.x/pixel-art/svg?seed=DragonPlayer" alt="">
+
+                    <div class="message-content">
+                        <strong>DragonPlayer</strong>
+                        <p>Estou dentro! Podemos fechar uma squad.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="message own">
+
+                    <div class="message-content">
+                        <strong>Você</strong>
+                        <p>Boa! Vou ficar disponível à noite.</p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- CAMPO DE MENSAGEM -->
+            <form class="chat-input-area" id="chat-form">
+
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Digite sua mensagem..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" class="send-button"
+                    aria-label="Enviar mensagem">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- CONTROLES DE VOZ -->
+            <div class="audio-controls">
+
+                <button class="audio-button" id="microphone-button">
+
+                    <i class="fa-solid fa-microphone"></i>
+                    Ativar microfone
+
+                </button>
+
+                <button class="audio-button" id="mute-button" disabled>
+
+                    <i class="fa-solid fa-microphone-slash"></i>
+                    Silenciar
+
+                </button>
+
+            </div>
+
+            <p class="audio-status" id="audio-status">
+                Microfone desativado.
+            </p>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // NOTIFICAÇÕES
+        const notificationButton =
+            document.getElementById("notification-button");
+
+        const notificationMenu =
+            document.getElementById("notification-menu");
+
+        notificationButton.addEventListener("click", function() {
+
+            notificationMenu.classList.toggle("active");
+
+        });
+
+
+        // FECHAR NOTIFICAÇÕES AO CLICAR FORA
+        document.addEventListener("click", function(event) {
+
+            if (!event.target.closest(".notification-area")) {
+
+                notificationMenu.classList.remove("active");
+
+            }
+
+        });
+
+
+        // CHAT
+        const chatForm = document.getElementById("chat-form");
+
+        const messageInput = document.getElementById("message-input");
+
+        const chatMessages = document.getElementById("chat-messages");
+
+
+        chatForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const message = messageInput.value.trim();
+
+            if (message === "") return;
+
+            const messageElement = document.createElement("div");
+
+            messageElement.className = "message own";
+
+            const content = document.createElement("div");
+            content.className = "message-content";
+
+            const name = document.createElement("strong");
+            name.textContent = "Você";
+
+            const text = document.createElement("p");
+            text.textContent = message;
+
+            content.appendChild(name);
+            content.appendChild(text);
+
+            messageElement.appendChild(content);
+
+            chatMessages.appendChild(messageElement);
+
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            messageInput.value = "";
+
+        });
+
+
+        // PARTICIPANTES DA SALA
+        let participants = [
+            {
+                name: "Você",
+                image: "https://i.pravatar.cc/100?img=12"
+            },
+            {
+                name: "Felipe",
+                image: "https://i.pravatar.cc/100?img=11"
+            },
+            {
+                name: "Dragon",
+                image: "https://api.dicebear.com/9.x/pixel-art/svg?seed=DragonPlayer"
+            },
+            {
+                name: "Cyber",
+                image: "https://api.dicebear.com/9.x/adventurer/svg?seed=CyberNinja"
+            }
+        ];
+
+
+        function updateParticipants() {
+
+            const container = document.getElementById("participants");
+
+            container.innerHTML = "";
+
+            participants.forEach(person => {
+
+                const item = document.createElement("div");
+                item.className = "participant";
+
+                const img = document.createElement("img");
+                img.src = person.image;
+                img.alt = "Avatar de " + person.name;
+
+                const name = document.createElement("span");
+                name.textContent = person.name;
+
+                item.appendChild(img);
+                item.appendChild(name);
+
+                container.appendChild(item);
+
+            });
+
+            const slots = document.createElement("span");
+
+            slots.className = "participant-slots";
+
+            slots.textContent = participants.length + "/4 pessoas";
+
+            container.appendChild(slots);
+
+            updateInviteButtons();
+
+        }
+
+
+        // CONVIDAR AMIGOS
+        function inviteFriend(name) {
+
+            if (participants.length >= 4) {
+
+                alert("A sala já está cheia! O limite é de 4 pessoas.");
+
+                return;
+
+            }
+
+            const friend = Array.from(
+                document.querySelectorAll(".friend")
+            ).find(item =>
+                item.querySelector("h3").textContent === name
+            );
+
+            if (!friend) return;
+
+            if (friend.querySelector(".offline")) {
+
+                alert("Este amigo está offline no momento.");
+
+                return;
+
+            }
+
+            if (participants.some(person => person.name === name)) {
+
+                alert("Este jogador já está na sala!");
+
+                return;
+
+            }
+
+            const image = friend.querySelector("img").src;
+
+            participants.push({
+                name: name,
+                image: image
+            });
+
+            updateParticipants();
+
+            alert(name + " foi adicionado à sala!");
+
+        }
+
+
+        function updateInviteButtons() {
+
+            document.querySelectorAll(".friend").forEach(friend => {
+
+                const name = friend.querySelector("h3").textContent;
+
+                const button = friend.querySelector("button");
+
+                const alreadyInRoom = participants.some(
+                    person => person.name === name
+                );
+
+                button.disabled =
+                    participants.length >= 4 || alreadyInRoom;
+
+                button.innerHTML = alreadyInRoom
+                    ? '<i class="fa-solid fa-check"></i>'
+                    : '<i class="fa-solid fa-plus"></i>';
+
+            });
+
+        }
+
+
+        // MICROFONE
+        let audioStream = null;
+
+        let isMuted = false;
+
+        const microphoneButton =
+            document.getElementById("microphone-button");
+
+        const muteButton =
+            document.getElementById("mute-button");
+
+        const audioStatus =
+            document.getElementById("audio-status");
+
+
+        microphoneButton.addEventListener("click", async function() {
+
+            try {
+
+                if (!navigator.mediaDevices ||
+                    !navigator.mediaDevices.getUserMedia) {
+
+                    throw new Error("Microfone não disponível neste navegador ou contexto.");
+
+                }
+
+                audioStream = await navigator.mediaDevices.getUserMedia({
+                    audio: true
+                });
+
+                isMuted = false;
+
+                audioStream.getAudioTracks().forEach(track => {
+                    track.enabled = true;
+                });
+
+                microphoneButton.classList.add("active");
+
+                microphoneButton.innerHTML =
+                    '<i class="fa-solid fa-microphone"></i> Microfone ligado';
+
+                muteButton.disabled = false;
+
+                muteButton.classList.remove("active");
+
+                audioStatus.textContent =
+                    "Microfone ativado neste dispositivo.";
+
+            } catch (error) {
+
+                audioStatus.textContent =
+                    "Não foi possível acessar o microfone. Verifique as permissões do navegador.";
+
+            }
+
+        });
+
+
+        // SILENCIAR MICROFONE
+        muteButton.addEventListener("click", function() {
+
+            if (!audioStream) return;
+
+            isMuted = !isMuted;
+
+            audioStream.getAudioTracks().forEach(track => {
+                track.enabled = !isMuted;
+            });
+
+            muteButton.classList.toggle("active", isMuted);
+
+            muteButton.innerHTML = isMuted
+                ? '<i class="fa-solid fa-microphone-slash"></i> Ativar som'
+                : '<i class="fa-solid fa-microphone-slash"></i> Silenciar';
+
+            audioStatus.textContent = isMuted
+                ? "Microfone silenciado."
+                : "Microfone ativado neste dispositivo.";
+
+        });
+
+
+        // LIBERAR MICROFONE AO SAIR DA PÁGINA
+        window.addEventListener("pagehide", function() {
+
+            if (audioStream) {
+
+                audioStream.getTracks().forEach(track => track.stop());
+
+            }
+
+        });
+
+
+        // INICIALIZAÇÃO
+        updateParticipants();
+
+    </script>
+
+</body>
+
+</html>

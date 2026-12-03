@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Finder - Premium</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo-checkout.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <h1>
+            <i class="fa-solid fa-crown"></i>
+            Play to Win - Premium
+        </h1>
+
+        <p>
+            Desbloqueie novas possibilidades e encontre seus parceiros de jogo!
+        </p>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+
+        <!-- CAIXA 1: RESUMO DO PEDIDO -->
+        <section class="box">
+
+            <h2>Resumo do pedido</h2>
+
+            <div class="premium-title">
+
+                <div class="premium-icon">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+
+                <div>
+                    <h3>Plano Premium</h3>
+                    <p>Tenha acesso a todos os benefícios exclusivos.</p>
+                </div>
+
+            </div>
+
+
+            <!-- DURAÇÃO DA ASSINATURA -->
+            <div class="duration">
+
+                <label for="duration-select">
+                    Duração da assinatura
+                </label>
+
+                <select id="duration-select">
+
+                    <option value="1" data-price="19.90">
+                        1 mês
+                    </option>
+
+                    <option value="3" data-price="49.90">
+                        3 meses
+                    </option>
+
+                    <option value="6" data-price="89.90">
+                        6 meses
+                    </option>
+
+                    <option value="12" data-price="159.90">
+                        12 meses
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- VALOR DO PEDIDO -->
+            <div class="price-area">
+
+                <span>Valor total do pedido</span>
+
+                <strong id="total-price">
+                    R$ 19,90
+                </strong>
+
+            </div>
+
+
+            <!-- VANTAGENS PREMIUM -->
+            <div class="benefits">
+
+                <h3>Vantagens da conta Premium</h3>
+
+                <ul>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Lista de amizades ilimitada.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Chat com salas de áudio ilimitadas.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        <strong>Filtros Avançados de Busca:</strong>
+                        encontre jogadores com características específicas.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Destaque no perfil e maior visibilidade para outros jogadores.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Acesso a estatísticas e informações detalhadas dos jogadores.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Criação de salas privadas para jogar com seus amigos.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Selo exclusivo de usuário Premium.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CAIXA 2: PAGAMENTO -->
+        <section class="box">
+
+            <h2>Forma de pagamento</h2>
+
+            <p style="color: #aaa; font-size: 13px; margin-bottom: 22px;">
+                Selecione como deseja realizar o pagamento.
+            </p>
+
+
+            <form id="payment-form">
+
+                <div class="payment-methods">
+
+
+                    <!-- CARTÃO DE CRÉDITO -->
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="Cartão de crédito"
+                            required
+                        >
+
+                        <div class="payment-icon">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <h3>Cartão de crédito</h3>
+                            <p>Visa, Mastercard, Elo e outros.</p>
+                        </div>
+
+                    </label>
+
+
+                    <!-- CARTÃO DE DÉBITO -->
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="Cartão de débito"
+                        >
+
+                        <div class="payment-icon">
+                            <i class="fa-solid fa-credit-card"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <h3>Cartão de débito</h3>
+                            <p>Pague diretamente pela sua conta.</p>
+                        </div>
+
+                    </label>
+
+
+                    <!-- PIX -->
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="Pix"
+                        >
+
+                        <div class="payment-icon">
+                            <i class="fa-brands fa-pix"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <h3>Pix</h3>
+                            <p>Pagamento rápido e instantâneo.</p>
+                        </div>
+
+                    </label>
+
+
+                    <!-- PAYPAL -->
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="PayPal"
+                        >
+
+                        <div class="payment-icon">
+                            <i class="fa-brands fa-paypal"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <h3>PayPal</h3>
+                            <p>Pague através da sua conta PayPal.</p>
+                        </div>
+
+                    </label>
+
+
+                    <!-- BOLETO -->
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="Boleto bancário"
+                        >
+
+                        <div class="payment-icon">
+                            <i class="fa-solid fa-barcode"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <h3>Boleto bancário</h3>
+                            <p>Pagamento por código de barras.</p>
+                        </div>
+
+                    </label>
+
+                </div>
+
+
+                <!-- BOTÃO FINALIZAR -->
+                <button type="submit" class="confirm-button">
+
+                    <i class="fa-solid fa-lock"></i>
+                    Confirmar assinatura
+
+                </button>
+
+
+                <p class="security-info">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Ambiente de pagamento seguro.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // ATUALIZAR PREÇO CONFORME A DURAÇÃO
+        const durationSelect = document.getElementById("duration-select");
+
+        const totalPrice = document.getElementById("total-price");
+
+        durationSelect.addEventListener("change", function() {
+
+            const selectedOption = this.options[this.selectedIndex];
+
+            const price = Number(selectedOption.dataset.price);
+
+            totalPrice.textContent = price.toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "BRL"
+            });
+
+        });
+
+
+        // DESTACAR FORMA DE PAGAMENTO SELECIONADA
+        const paymentOptions = document.querySelectorAll(".payment-option");
+
+        paymentOptions.forEach(option => {
+
+            option.addEventListener("click", function() {
+
+                paymentOptions.forEach(item => {
+                    item.classList.remove("selected");
+                });
+
+                this.classList.add("selected");
+
+            });
+
+        });
+
+
+        // CONFIRMAR PEDIDO
+        document.getElementById("payment-form").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const payment = document.querySelector('input[name="payment"]:checked');
+
+            const duration = durationSelect.value;
+
+            const price = totalPrice.textContent;
+
+            alert(
+                "Pedido realizado com sucesso!\n\n" +
+                "Plano: Premium\n" +
+                "Duração: " + duration + " mês(es)\n" +
+                "Valor: " + price + "\n" +
+                "Pagamento: " + payment.value
+            );
+
+        });
+
+    </script>
+
+</body>
+
+</html>

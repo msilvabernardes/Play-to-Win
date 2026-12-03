@@ -1,0 +1,556 @@
+@charset "UTF-8"
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            background: black url(imagens/Designer-2.png) center top no-repeat fixed;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            min-height: 96vh;
+            font-family: 'Bungee', sans-serif;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        /* CABEÇALHO */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 35px;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #f5c542;
+            text-align: center;
+        }
+
+        .logo i {
+            margin-right: 8px;
+        }
+
+        /* NOTIFICAÇÕES */
+        .notification-area {
+            position: relative;
+        }
+
+        .notification-button {
+            position: relative;
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .notification-count {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: #e53935;
+            color: white;
+            font-size: 10px;
+            padding: 3px 6px;
+            border-radius: 50%;
+        }
+
+        .notification-menu {
+            display: none;
+            position: absolute;
+            top: 45px;
+            right: 0;
+            width: 320px;
+            background: #242424;
+            border: 1px solid #444;
+            border-radius: 10px;
+            padding: 15px;
+            z-index: 10;
+            box-shadow: 0 5px 20px #0008;
+
+        }
+
+        .notification-menu.active {
+            display: block;
+        }
+
+        .notification-menu h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            
+        }
+
+        .notification-item {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #393939;
+            font-size: 12px;
+            color: #ddd;
+            line-height: 1.5;
+        }
+
+        .notification-item:last-child {
+            border-bottom: none;
+        }
+
+        .notification-item i {
+            color: #00e676;
+            font-size: 16px;
+        }
+
+        /* PERFIL PRINCIPAL */
+        .profile-section {
+            margin: 25px 35px;
+            padding: 25px;
+            background: #222;
+            border: 1px solid #383838;
+            border-radius: 12px;
+            color: #00c968;
+        }
+
+        .profile-top {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 25px;
+
+        }
+
+        .profile-photo {
+            width: 105px;
+            height: 105px;
+            border-radius: 50%;
+            border: 3px solid #f5c542;
+            object-fit: cover;
+        }
+
+        .profile-data h1 {
+            font-size: 25px;
+            margin-bottom: 8px;
+            
+        }
+
+        .profile-data p {
+            font-size: 13px;
+            color: #aaa;
+            margin-bottom: 10px;
+        }
+
+        .premium-badge {
+            display: inline-block;
+            background: #f5c542;
+            color: #222;
+            padding: 6px 12px;
+            border-radius: 5px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .profile-details {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .profile-detail {
+            color: #bbb;
+            font-size: 12px;
+        }
+
+        .profile-detail strong {
+            color: white;
+            margin-left: 4px;
+        }
+
+        .reputation {
+            color: #00e676 !important;
+        }
+
+        /* JOGOS DO USUÁRIO */
+        .games-section h2 {
+            font-size: 17px;
+            margin-bottom: 15px;
+            color: #00e676;
+        }
+
+        .games-list {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 15px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .game-info {
+            background: #303030;
+            border-radius: 9px;
+            padding: 15px;
+            border: 1px solid #444;
+        }
+
+        .game-info h3 {
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .game-info p {
+            font-size: 12px;
+            color: #bbb;
+            margin-bottom: 7px;
+        }
+
+        .game-info strong {
+            color: #00e676;
+        }
+
+        /* ÁREA INFERIOR */
+        main {
+            display: grid;
+            grid-template-columns: 290px minmax(0, 1fr);
+            gap: 25px;
+            margin: 0 35px 30px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        /* CAIXAS */
+        .content-box {
+            background: #222;
+            border: 1px solid #383838;
+            border-radius: 12px;
+            padding: 20px;
+            min-width: 0;
+            
+        }
+
+        .content-box h2 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #00c968;
+        }
+
+        /* LISTA DE AMIGOS */
+        .friends-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            
+        }
+
+        .friend {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 13px;
+            border-bottom: 1px solid #383838;
+            color: white;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .friend:last-child {
+            border-bottom: none;
+        }
+
+        .friend img {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #444;
+        }
+
+        .friend-data {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .friend-data h3 {
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+
+        .friend-data p {
+            color: #999;
+            font-size: 10px;
+        }
+
+        .online {
+            color: #00e676 !important;
+        }
+
+        .offline {
+            color: #888 !important;
+        }
+
+        .invite-button {
+            background: transparent;
+            border: 1px solid #00c968;
+            color: #00e676;
+            border-radius: 5px;
+            padding: 6px 8px;
+            cursor: pointer;
+            font-size: 11px;
+        }
+
+        .invite-button:hover {
+            background: #00c968;
+            color: #111;
+        }
+
+        .invite-button:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        /* CHAT */
+        .chat-box {
+            display: flex;
+            flex-direction: column;
+            min-height: 500px;
+        }
+
+        .chat-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #444;
+        }
+
+        .chat-header h2 {
+            margin: 0;
+        }
+
+        .room-status {
+            color: #00e676;
+            font-size: 11px;
+        }
+
+        /* PARTICIPANTES */
+        .participants {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding: 15px 0;
+            border-bottom: 1px solid #383838;
+        }
+
+        .participant {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 11px;
+            color: #ddd;
+        }
+
+        .participant img {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .participant-slots {
+            margin-left: auto;
+            color: #999;
+            font-size: 11px;
+        }
+
+        /* MENSAGENS */
+        .chat-messages {
+            flex: 1;
+            min-height: 220px;
+            max-height: 280px;
+            overflow-y: auto;
+            padding: 15px 5px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .message {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+        }
+
+        .message img {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .message-content {
+            background: #303030;
+            padding: 10px 12px;
+            border-radius: 8px;
+            max-width: 80%;
+        }
+
+        .message-content strong {
+            display: block;
+            font-size: 11px;
+            color: #00e676;
+            margin-bottom: 5px;
+        }
+
+        .message-content p {
+            font-size: 12px;
+            color: #ddd;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .message.own {
+            justify-content: flex-end;
+        }
+
+        .message.own .message-content {
+            background: #174b32;
+        }
+
+        .message.own strong {
+            color: #8affbd;
+        }
+
+        /* CAMPO DE MENSAGEM */
+        .chat-input-area {
+            display: flex;
+            gap: 10px;
+            padding-top: 15px;
+            border-top: 1px solid #383838;
+        }
+
+        .chat-input-area input {
+            flex: 1;
+            min-width: 0;
+            background: #303030;
+            border: 1px solid #444;
+            border-radius: 7px;
+            padding: 12px;
+            color: white;
+            outline: none;
+        }
+
+        .chat-input-area input:focus {
+            border-color: #00e676;
+        }
+
+        .send-button {
+            background: #00c968;
+            color: #111;
+            border: none;
+            padding: 0 17px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .send-button:hover {
+            background: #00e676;
+        }
+
+        /* CONTROLES DE ÁUDIO */
+        .audio-controls {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .audio-button {
+            flex: 1;
+            background: #303030;
+            color: white;
+            border: 1px solid #444;
+            border-radius: 7px;
+            padding: 11px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .audio-button:hover {
+            border-color: #00e676;
+        }
+
+        .audio-button.active {
+            background: #174b32;
+            border-color: #00e676;
+            color: #00e676;
+        }
+
+        .audio-status {
+            font-size: 11px;
+            color: #999;
+            margin-top: 10px;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 900px) {
+
+            main {
+                grid-template-columns: 250px minmax(0, 1fr);
+                margin: 0 20px 25px;
+                gap: 15px;
+            }
+
+            .profile-section {
+                margin: 20px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+        }
+
+        @media (max-width: 650px) {
+
+            main {
+                display: flex;
+                flex-direction: column;
+                margin: 0 15px 20px;
+            }
+
+            .profile-section {
+                margin: 15px;
+                padding: 18px;
+            }
+
+            .profile-top {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .profile-photo {
+                width: 85px;
+                height: 85px;
+            }
+
+            .games-list {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-details {
+                gap: 12px;
+            }
+
+            .notification-menu {
+                width: min(320px, calc(100vw - 30px));
+            }
+
+        }

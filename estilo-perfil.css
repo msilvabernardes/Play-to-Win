@@ -1,0 +1,298 @@
+@charset "UTF-8"
+
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Bungee', sans-serif;
+        }
+
+        body {
+            background: black url(imagens/Designer-2.png) center top no-repeat fixed;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            min-height: 96vh;
+            color: #00c968;
+        }
+
+        /* BUSCADOR */
+        header {
+            display: flex;
+            justify-content: center;
+            padding: 25px 20px 35px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            width: 55%;
+            max-width: 600px;
+            background-color: #292929;
+            border: 1px solid #555;
+            border-radius: 30px;
+            padding: 4px 15px;
+        }
+
+        .search-box input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: white;
+            padding: 10px;
+            font-size: 15px;
+            min-width: 0;
+        }
+
+        .search-box input::placeholder {
+            color: #aaa;
+        }
+
+        .search-box button {
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 19px;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .search-box button:hover {
+            color: #00e676;
+        }
+
+        /* CONTEÚDO PRINCIPAL */
+        main {
+            display: flex;
+            gap: 35px;
+            padding: 10px 45px 25px;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        /* FILTROS */
+        .filters {
+            width: 240px;
+            min-width: 240px;
+            background-color: #222;
+            border: 1px solid #383838;
+            border-radius: 12px;
+            padding: 22px;
+            height: fit-content;
+        }
+
+        .filters h2 {
+            font-size: 21px;
+            margin-bottom: 25px;
+            font-family: 'Bungee', sans-serif;
+        }
+
+        .filter-group {
+            margin-bottom: 25px;
+        }
+
+        .filter-group h3 {
+            font-size: 15px;
+            margin-bottom: 14px;
+            color: #00e676;
+            font-family: 'Bungee', sans-serif;
+        }
+
+        /* OPÇÕES DOS FILTROS */
+        .filter-option {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            cursor: pointer;
+            color: #ddd;
+        }
+
+        .filter-option input {
+            accent-color: #00e676;
+            cursor: pointer;
+            width: 15px;
+            height: 15px;
+        }
+
+        /* SLIDERS */
+        .range-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #ddd;
+            margin-bottom: 10px;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            accent-color: #00e676;
+            cursor: pointer;
+        }
+
+        /* RESULTADOS */
+        .players-container {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .players-container h2 {
+            margin-bottom: 8px;
+            font-size: 21px;
+            font-family: 'Bungee', sans-serif;
+        }
+
+        .players-subtitle {
+            color: #cec8c8;
+            font-size: 20px;
+            margin-bottom: 22px;
+        }
+
+        /* GRID DOS JOGADORES */
+        .players-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        /* CARTÃO DO JOGADOR */
+        .player-card {
+            background-color: #222;
+            border: 1px solid #383838;
+            border-radius: 12px;
+            padding: 15px 10px;
+            text-align: center;
+            transition: transform 0.3s, border 0.3s;
+        }
+
+        .player-card:hover {
+            transform: translateY(-4px);
+            border-color: #00e676;
+        }
+
+        /* AVATAR */
+        .avatar {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            margin: 0 auto 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            font-weight: bold;
+            border: 3px solid #444;
+        }
+
+        .avatar-1 {
+            background: linear-gradient(135deg, #5426a8, #d34e91);
+        }
+
+        .avatar-2 {
+            background: linear-gradient(135deg, #126b75, #31c7a1);
+        }
+
+        .avatar-3 {
+            background: linear-gradient(135deg, #a14d16, #e5b33e);
+        }
+
+        .avatar-4 {
+            background: linear-gradient(135deg, #234a9a, #70a9f5);
+        }
+
+        /* INFORMAÇÕES */
+        .player-card h3 {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .player-info {
+            color: #aaa;
+            font-size: 11px;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .premium {
+            color: #f5c542;
+            font-weight: bold;
+        }
+
+        .common {
+            color: #aaa;
+        }
+
+        /* BOTÃO DE CONTATO */
+        .contact-button {
+            width: 100%;
+            background-color: #00c968;
+            color: #111;
+            border: none;
+            border-radius: 6px;
+            padding: 9px 5px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .contact-button:hover {
+            background-color: #00e676;
+        }
+
+        .player-card.hidden {
+            display: none;
+        }
+
+        /* RESULTADO VAZIO */
+        .no-results {
+            display: none;
+            color: #aaa;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        /* TABLETS */
+        @media (max-width: 1000px) {
+
+            main {
+                padding: 10px 25px;
+                gap: 20px;
+            }
+
+            .players-grid {
+                grid-template-columns: repeat(2, minmax(0, 180px));
+                gap: 18px;
+            }
+
+        }
+
+        /* CELULARES */
+        @media (max-width: 600px) {
+
+            header {
+                padding: 20px;
+            }
+
+            .search-box {
+                width: 100%;
+            }
+
+            main {
+                flex-direction: column;
+                padding: 10px 20px 25px;
+            }
+
+            .filters {
+                width: 100%;
+                min-width: unset;
+            }
+
+            .players-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+        }
