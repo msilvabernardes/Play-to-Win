@@ -1,34 +1,41 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bem vindo ao Play to Win</title>
+    <title>Login-Play to Win</title>
     <link rel="stylesheet" href="estilo.css">
-    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
 </head>
 <body>
-
-    <header>
-        <h1>A jogatina começa agora!</h1>
-    </header>
- 
     <form action="login.php">
 
-        <p>Bem-vindo de volta, gamer!</p>
+        <p>Bem-vindo de volta!</p>
         <br>
 
         <div class="login">
 
             <label for="ilogin">Login</label>
             <input type="email" name="login" id="ilogin" placeholder="seu e-mail" required autocomplete="on" maxlength="30"></input>
-            <div class="entrar">
+
+        </div>
+        <br>
+        <div class="senha">
+
+            <label for="isenha">Senha</label>
+            <input type="password" name="senha" id="isenha" placeholder="sua senha" required autocomplete="current-password">
+
+        </div>
+
+        <div class="entrar">
             <input id="entrar" type="submit" value="Entrar">
             <br>
             <a id="esqueci" href="esqueci.html">Esqueci a senha</a>
         </div>
     
     </form>
-
 </body>
+</html>
